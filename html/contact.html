@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>LNH : Légendes et Évolution</title>
+  <link rel="icon" type="image/png" href="../Images/favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <meta name="Loick Mackay" content="LNH">
+  <link rel="stylesheet" href="../css/styles.css">
+ 
+</head>
+
+ <body>
+ <header class="header">
+   <h1 class="titre-principal">LNH : Légendes et Évolution</h1>
+   <h2 class="slogan-principal">Des six équipes historiques aux grandes rivalités d'aujourd'hui.</h2>
+  
+   <picture class="picture">
+      <source srcset=" " media="(max-width: 600px)">
+      <source srcset=" " media="(min-width: 601px)">
+      <img class="picture__principal" src="../Images/National_Hockey_League_shield250px.svg.webp" alt="Logo de la LNH">
+   </picture>
+
+   <nav class="nav">
+  <ul class="nav__liste">
+    <li class="nav__item">
+      <a class="nav__lien " href="../index.html">Acceuil</a>
+    </li>
+    <li class="nav__item">
+      <a class="nav__lien" href="#">Articles</a>
+      <ul class="nav__sous-liste">
+        <li class="nav__sous-item">
+          <a class="nav__sous-lien" href="article-1canadiens-montreal.html">Les Canadiens de Montréal</a>
+        </li>
+        <li class="nav__sous-item">
+          <a class="nav__sous-lien" href="article-2mapleleafs-toronto.html">Les Maple leafs de Toronto</a>
+        </li>
+        <li class="nav__sous-item">
+          <a class="nav__sous-lien" href="article-3bruins-boston.html">Les Bruins de Boston</a>
+        </li>
+        <li class="nav__sous-item">
+          <a class="nav__sous-lien" href="article-4rangers-newyork.html">Les Rangers de New-York</a>
+        </li>
+        <li class="nav__sous-item">
+          <a class="nav__sous-lien" href="article-5blackhawks-chicago.html">Les Blackhawks de Chicago</a>
+        </li>
+        <li class="nav__sous-item">
+          <a class="nav__sous-lien" href="article-6redwings-detroit.html">Les Red-Wings de Détroit</a>
+        </li>
+      </ul>
+    </li>
+    <li class="nav__item">
+      <a class="nav__lien" href="a-propos.html">À propos</a>
+    </li>
+    <li class="nav__item">
+      <a class="nav__lien nav__lien--actif" href="contact.html">Contact</a>
+    </li>
+  </ul>
+</nav>
+ </header>
+<h1 class="titre__formulaire">Contactez Nous!</h1>
+<h2 class="sous-titre__formulaire">Pour toutes questions ou commentaires </h2>
+
+  <form class="formulaire" action="traitement.php" method="post">
+    <fieldset class="contact__fieldset">
+    <legend class="contact__legende">Identification</legend>
+
+        <label for="nom">Nom : </label> <input type="text" name="nom" id="nom">  
+        <label for="prenom">Prénom : </label> <input type="text" name="prenom" id="prenom">
+    </fieldset>
+
+    <fieldset class="contact__fieldset">
+    <legend class="contact__legende">Adresse</legend>
+        <div class="contact__div">
+        <label class="contact__libelle-texte"  for="rue">Rue : </label> <input class="contact__champ-texte" type="text" name="rue" id="rue">  
+        </div>
+        <div class="contact__div">
+        <label class="contact__libelle-texte"  for="ville">Ville : </label> <input class="contact__champ-texte" type="text" name="ville" id="ville"> 
+        </div>
+        <div class="contact__div">
+        <label class="contact__libelle-texte"  for="province">Province : </label>
+            <select name="listeprovince" id="province">
+            <option value="quebec">Québec</option>
+            <option value="ontario">Ontario</option>
+            <option value="saskatchewan">Saskatchewan</option>
+            <option value="manitoba">Manitoba</option>
+            <option value="quebec" selected="selected">Québec</option>
+          </select>
+        </div>
+          <div class="contact__div">
+          <label class="contact__libelle-texte" for="codepostal">Code postal : </label> <input class="contact__champ-texte" type="text" name="codepostal" id="codepostal"> 
+          </div>
+          <div class="contact__div">
+          <label class="contact__libelle-texte" for="courriel">Courriel : </label> <input class="contact__champ-texte" type="text" name="courriel" id="courriel"> 
+          </div>
+    </fieldset>
+
+    <fieldset class="contact__fieldset">
+    <legend class="contact__legende">Langue de communication</legend>
+    <div class="contact__div">
+        <input class="contact__champ-radio" type="radio" name="menu" value="francais" id="francais">
+        <label class="contact__libelle-radio" for="francais">Francais</label>
+      </div>
+    <div class="contact__div">
+        <input class="contact__champ-radio" type="radio" name="menu" value="anglais" id="anglais">
+        <label class="contact__libelle-radio" for="anglais">Anglais</label>
+      </div>
+    </fieldset>
+
+    <fieldset class="contact__fieldset"> 
+    <legend class="contact__legende">Votre questionnement concerne:</legend>
+         <div class="contact__div">
+            <input class="contact__champ-radio" type="checkbox" name="Raison" value="Questionnement sur le contenu" id="Questionnement sur le contenu">
+            <label class="contact__libelle-radio" for="Questionnement sur le contenu">Questionnement sur le contenu du site</label>
+         </div>
+<div class="contact__div">
+            <input class="contact__champ-radio" type="checkbox" name="Raison" value="Questionnement général" id="Questionnement général">
+            <label class="contact__libelle-radio" for="Questionnement général">Questionnement général</label>
+            </div>
+
+<div class="contact__div">
+             <input class="contact__champ-radio" type="checkbox" name="Raison" value="Autres" id="Autres">
+            <label class="contact__libelle-radio" for="Autres">Autre</label>
+            </div>
+    </fieldset>
+
+    <fieldset class="contact__fieldset">
+        <legend class="contact__legende">Où avez vous entendu parler du site ?</legend>
+         
+        <div class="contact__div">
+            <input class="contact__champ-radio" type="checkbox" name="Raison" value="Questionnement sur le contenu" id="Questionnement sur le contenu">
+            <label class="contact__libelle-radio" for="Questionnement sur le contenu">Un ami/Membre de famille</label>
+          </div>
+          <div class="contact__div">
+            <input class="contact__champ-radio" type="checkbox" name="Raison" value="Questionnement général" id="Questionnement général">
+            <label class="contact__libelle-radio" for="Questionnement général">Un réseau sociaux</label>
+            <textarea class="textarea__qg">Si oui écrivez lequel ici...</textarea>
+          </div>
+
+            <div class="contact__div">
+             <input class="contact__champ-radio" type="checkbox" name="Raison" value="Autres" id="Autres">
+            <label class="contact__libelle-radio" for="Autres">Autre</label>
+            </div>
+    </fieldset>
+    
+    <fieldset class="contact__fieldset">
+    <legend class="contact__legende">Posez votre question:</legend>  
+
+        <textarea class="contact__zone-texte" name="avis">Écrivez ici...</textarea>
+
+    </fieldset>
+
+    <fieldset class="contact__fieldset">
+
+    <legend class="contact__div-soumettre">Faites parvenir votre texte au format pdf</legend>
+        <input  type="file" name="txt">
+    </fieldset>
+    
+    <input class="contact__champ-soumettre" type="submit" value="Soumettre votre formulaire de questionnement">
+</form>
+
+
+<div class="separateur"></div>
+
+ <footer class="footer">
+
+  <section class="infolettre">
+  <h2 class="infolettre__titre">Abonnez-vous à notre infolettre</h2>
+  <form class="infolettre__form" method="post" action="traitement.php" id="abonnement">
+    <input class="infolettre__courriel" type="email" id="courriel" value="Inscrire votre courriel" onFocus="javascript:this.value=''">
+    <!-- Le 'onFocus' efface le texte lorsque l'utilisateur clique sur le champ -->
+    <input class="infolettre__bouton" type="submit" value="Envoyer">
+  </form>
+</section>
+
+<ul class="menu-sociaux">
+  <li class="menu-sociaux__item">
+    <a class="menu-sociaux__lien menu-sociaux__lien--facebook" href="#">
+      <img src="../Images/media-sociaux/ico-facebook_w100.png" class="menu-sociaux__img" alt="Facebook" width="50" height="50">
+      </a>
+  </li>
+  <li class="menu-sociaux__item">
+    <a class="menu-sociaux__lien menu-sociaux__lien--instagram" href="#">
+      <img src="../Images/media-sociaux/ico-instagram_w100.png" class="menu-sociaux__img" alt="Instagram" width="50" height="50">
+      </a>
+  </li>
+  <li class="menu-sociaux__item">
+    <a class="menu-sociaux__lien menu-sociaux__lien--youtube" href="#">
+      <img src="../Images/media-sociaux/ico-linkedin_w100.png" class="menu-sociaux__img" alt="LinkedIn" width="50" height="50">
+           </a>
+  </li>
+  <li class="menu-sociaux__item">
+    <a class="menu-sociaux__lien menu-sociaux__lien--linkedin" href="#">
+      <img src="../Images/media-sociaux/ico-youtube_w100.png" class="menu-sociaux__img" alt="LinkedIn" width="50" height="50"> 
+      </a>
+  </li>
+</ul>
+
+<li class="nav__bas-de-page">
+          <a class="nav__lien-bas" href="../html/a-propos.html">À propos</a>
+        </li>
+
+<p class="footer__copyright">Webzine LNH: Légendes et évolutions 2026 | Tout droits reservés </p>
+
+
+
+
+
+
+
+
+ </footer> 
+</body>
+ </html>
