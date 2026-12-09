@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
 
 /* RÉINIT */
  * {
@@ -13,7 +13,7 @@
 
 /* CHARTE TYPO */
 :root {
-    font-family: Nunito;
+    font-family: "Nunito", sans-serif;
     font-size: 1em;
     color: #333;
 }
@@ -27,16 +27,34 @@
 .titre-principal{
 font-size: 2.2em;
 color: black;
-font-family: Poppins;
+font-family: Poppins, sans-serif;
 text-align: center;
 }
+@media (max-width: 530px) {
+  .titre-principal{
+font-size: 1.7em;
+color: black;
+font-family: Poppins, sans-serif;
+text-align: center;
+}
+}
+
 .slogan-principal{
 font-size: 1.5em;
 color: black;
 text-align: center;
 margin-bottom: 10px;
-
 }
+
+@media (max-width: 530px) {
+ 
+ .slogan-principal {
+  font-size: 1em;
+}
+}
+
+
+
 header{
     background-color: white;
 }
@@ -67,10 +85,33 @@ header{
   align-items: center;
   height: 100%;
 
+
+}
+@media (max-width: 530px) {
+   .nav__liste{
+     list-style: none;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     height: 100%;
+
+  }
+  .nav {
+    height: 10.5em;
+  }
 }
 .nav__item {
-  padding: 0 .7em;
-  position: relative; /* Référence de positionnement pour le sous-menu */
+  padding:  7pt .7em;
+  position: relative;
+  
+  width: 100%;
+  text-align: center;/* Référence de positionnement pour le sous-menu */
+}
+@media (max-width: 530px) {
+  .nav__item{
+    border-bottom: white 2px solid ;
+  }
 }
 .nav__lien:link,
 .nav__lien:visited,
@@ -79,7 +120,8 @@ header{
   text-decoration: none;
   font-weight: bold;
   color: white;
-  padding-bottom: 1em; /* agrandit le lien pour être en mesure de glisser vers la sous-liste avant qu'elle ne disparaisse */
+  margin-bottom: 1em; 
+  /* agrandit le lien pour être en mesure de glisser vers la sous-liste avant qu'elle ne disparaisse */
 }
 .nav__lien:hover,
 .nav__lien:active,
@@ -95,12 +137,13 @@ header{
   display: none; /* Sous-menu invisible au repos */
   position: absolute; /* Position absolue */
   top: 1.8em; /* Positionne le sous-menu sous le menu principal */
-  left: .7em; /* Aligne le sous-menu avec le lien du menu principal */
+  left: .2em; /* Aligne le sous-menu avec le lien du menu principal */
   z-index: 100; /* Positionne le sous-menu au premier plan pour le rendre cliquable */
   /*width: ;*/
   border-top: solid 2px white; /* Bordure au sommet de la sous-liste */
   background-color: black; /* Couleur d'arrière-plan du sous-menu */
   white-space: nowrap; /* Empêche le changement de ligne pour les intitulés longs et qui comportent des espaces */
+  
 }
 .nav__item:hover .nav__sous-liste { /* Rend visible le sous-menu au survol */ 
   display: flex; /* sous-menu horizontal */
@@ -110,6 +153,11 @@ header{
   padding: 0.4em 0.6em;
   line-height: normal;
   height: auto;
+}
+.nav__lien--actif{
+  border: white 2px solid;
+  border-radius: 10px;
+  
 }
 .video__entete {
     width: 100vw;
@@ -149,10 +197,17 @@ padding-top: 40px;
 
 h1 {
     display: block;
-    margin: auto 50px auto auto
+    margin: 0;
 
 }
+@media (max-width: 530px) {
+  h1 {
+    display: block;
+    margin: 0;
+    font-size: 1.5em;
 
+}
+}
 
 
 
@@ -306,6 +361,12 @@ display: block;
   text-align: center;
 }
 
+.article__page{
+ margin-left: 10px;
+ margin-right: 10px;
+}
+
+
 .titre-page {
 text-align: center;
 padding-top: 80px;
@@ -372,6 +433,17 @@ margin-top: 40px;
 margin-bottom: 20px;
 }
 
+
+
+.figure{
+  width: 300px;
+  border: black 3px solid;
+  border-radius: 4px;
+  background-color: black;
+}
+
+
+@media(min-width: 530px){
 .figure{
   width: 300px;
   border: black 3px solid;
@@ -381,9 +453,17 @@ margin-bottom: 20px;
   float: left;
   margin-right: 10px;
 }
-@media(min-width: 600px) {
+}
+
+@media(max-width: 530px) {
   .figure{
-  position: center;
+  margin: 0 auto;
+}
+.figure__img{
+   margin: 0 auto;
+}
+.figure__figcaption {
+  margin: 0 auto;
 }
 }
 
@@ -398,8 +478,9 @@ margin-bottom: 20px;
   font-size: .7em;
   padding: .4em .4em .2em .4em;
   text-align: center;
+  
 }
-@media (min-width: 500px) {
+@media (min-width: 530px) {
   .section:nth-of-type(even) .figure {
     float: left;
     width: 50%;
@@ -413,11 +494,16 @@ margin-bottom: 20px;
 }
 p {
   font-family: Arial, Helvetica, sans-serif;
+  padding-top: 20px;
   padding-bottom: 20px;
   text-align: justify;
   
 }
-
+@media(min-width:530px){
+  p{
+    padding-top: 20px;
+  }
+}
 .section__h2 {
   text-align: center;
 }
@@ -521,8 +607,19 @@ background-color: grey;
 }
 
 
+.border-box { 
+  width: 300px; 
+  padding: 10px; 
+  border: 7px double red;
+  box-sizing: border-box; 
+  display: block;
+  border-radius: 10px;
+  margin: 0 auto;
+  
+}
 
 
+@media(min-width:530){
 .border-box { 
   width: 300px; 
   padding: 10px; 
@@ -535,7 +632,7 @@ background-color: grey;
   margin-right: 50px;
   margin-top: -150px;
 }
-
+}
 
 .infolettre {
   display: flex; /* tranforme h2 et form en items flex */
